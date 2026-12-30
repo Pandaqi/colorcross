@@ -4,5 +4,8 @@ var starts_new_turn := false
 
 @abstract func do(cmds:PuzzleCommands) -> bool
 @abstract func undo(cmds:PuzzleCommands) -> bool
-@abstract func matches(cmd:PuzzleCommand) -> bool
-@abstract func is_valid() -> bool
+## Only games that give hints need this
+func matches(_cmd:PuzzleCommand) -> bool:
+	return false
+func is_valid() -> bool:
+	return true
