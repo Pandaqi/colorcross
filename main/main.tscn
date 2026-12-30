@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://b82dmkldhwbtm"]
 
 [ext_resource type="Script" uid="uid://csny0q26r4jr1" path="res://main/main.gd" id="1_53q0u"]
-[ext_resource type="Material" uid="uid://ba0au0k2poeau" path="res://puzzle-framework/menu/menu_shader_material_blobs.tres" id="2_4dugh"]
-[ext_resource type="Script" uid="uid://haho73xq30yv" path="res://puzzle-framework/tools/camera.gd" id="2_kfbq2"]
+[ext_resource type="Material" uid="uid://ba0au0k2poeau" path="res://puzzle-framework/screens/menu/menu_shader_material_blobs.tres" id="2_4dugh"]
+[ext_resource type="Script" uid="uid://haho73xq30yv" path="res://puzzle-framework/parts/camera.gd" id="2_kfbq2"]
 [ext_resource type="Script" uid="uid://bwm252ajjxnbk" path="res://map/puzzle_visualizer.gd" id="2_pjrb6"]
 [ext_resource type="PackedScene" uid="uid://htucohhk3tcd" path="res://map/cells/cell.tscn" id="3_xwkvk"]
 [ext_resource type="Script" uid="uid://dwp0u812vva2t" path="res://map/color-list/color_list.gd" id="4_c651c"]
 [ext_resource type="PackedScene" uid="uid://b4qn6mj3ff4yh" path="res://map/color-list/gems/gem.tscn" id="5_3wy1v"]
 [ext_resource type="Script" uid="uid://ba5swhem27a2p" path="res://map/helpers/tutorial.gd" id="6_0i4oc"]
-[ext_resource type="PackedScene" uid="uid://ddww3rpatsax8" path="res://puzzle-framework/tutorial/click-tap-indicator.tscn" id="7_bsumw"]
-[ext_resource type="PackedScene" uid="uid://q1jom8bphw8d" path="res://puzzle-framework/gameover/game_over_dialog.tscn" id="8_67ri8"]
+[ext_resource type="PackedScene" uid="uid://ddww3rpatsax8" path="res://puzzle-framework/parts/tutorial/click-tap-indicator.tscn" id="7_bsumw"]
+[ext_resource type="PackedScene" uid="uid://q1jom8bphw8d" path="res://puzzle-framework/screens/game_over/game_over_dialog.tscn" id="8_67ri8"]
 [ext_resource type="PackedScene" uid="uid://6sj60lx87ebw" path="res://map/helpers/helper.tscn" id="8_fwcvl"]
-[ext_resource type="PackedScene" uid="uid://2xygcypttdo7" path="res://puzzle-framework/game/game_menu.tscn" id="9_grrlh"]
+[ext_resource type="PackedScene" uid="uid://2xygcypttdo7" path="res://puzzle-framework/screens/game_menu/game_menu.tscn" id="9_grrlh"]
 
 [node name="Main" type="Node2D" unique_id=526913549 node_paths=PackedStringArray("vis")]
 script = ExtResource("1_53q0u")

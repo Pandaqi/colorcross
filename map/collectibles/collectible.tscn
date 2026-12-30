@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://06jpvofs603x" path="res://map/collectibles/collectible.gd" id="1_kyqja"]
 [ext_resource type="Texture2D" uid="uid://c81487oqyaxwy" path="res://map/collectibles/treasure-base@4x.png" id="2_cmlxf"]
-[ext_resource type="Texture2D" uid="uid://dbl1xuan7n3h5" path="res://puzzle-framework/gameover/circle-particle.png" id="2_jcy2v"]
+[ext_resource type="Texture2D" uid="uid://dbl1xuan7n3h5" path="res://puzzle-framework/screens/game_over/circle-particle.png" id="2_jcy2v"]
 [ext_resource type="Texture2D" uid="uid://b3slte3mspqsl" path="res://map/collectibles/treasure-overlay@4x.png" id="3_jcy2v"]
-[ext_resource type="AudioStream" uid="uid://c22atrntt5mds" path="res://puzzle-framework/game/sfx/positive_1.ogg" id="4_cmlxf"]
+[ext_resource type="AudioStream" uid="uid://c22atrntt5mds" path="res://puzzle-framework/audio/sfx/positive_1.ogg" id="4_cmlxf"]
 
 [node name="Collectible" type="Node2D" unique_id=1573437875 node_paths=PackedStringArray("overlay", "audio_collected")]
 script = ExtResource("1_kyqja")

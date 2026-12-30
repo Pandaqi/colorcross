@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://12ped22afmld" path="res://map/collectibles/collectible.tscn" id="2_n6jdi"]
 [ext_resource type="Texture2D" uid="uid://da4q6lke301r8" path="res://map/cells/grid-cell-base@4x.png" id="3_n6jdi"]
 [ext_resource type="Texture2D" uid="uid://dowhjwlmiwk2y" path="res://map/cells/grid-cell-overlay@4x.png" id="4_0026a"]
-[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/game/sfx/lock-unlock.ogg" id="5_n6jdi"]
+[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/audio/sfx/lock-unlock.ogg" id="5_n6jdi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2i8fk"]
 size = Vector2(256, 256)
