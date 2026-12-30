@@ -67,4 +67,3 @@ void fragment() {
 	vec4 surface_tex = texture(surface, UV);
 	COLOR.rgba *= vec4(remapped_line) * surface_tex.a;
 }
-
