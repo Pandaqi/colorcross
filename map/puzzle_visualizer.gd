@@ -32,7 +32,7 @@ func visualize(gen:PuzzleGenerator) -> void:
 	commands.do_finished.connect(_on_commands_finished)
 	commands.undo_finished.connect(_on_commands_finished)
 	
-	game_menu.commands = commands
+	commands.prepare_for_play(self)
 
 	cells = []
 	for cell_data in gen.grid.get_cells():
@@ -76,7 +76,7 @@ func _on_cell_clicked(c:Cell) -> void:
 	
 	busy = false
 
-func _on_commands_finished() -> void:
+func _on_commands_finished(_done = null) -> void:
 	refresh_hover()
 
 func refresh_hover() -> void:

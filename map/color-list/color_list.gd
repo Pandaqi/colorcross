@@ -72,7 +72,7 @@ func highlight_current() -> void:
 		active_tween.custom_step(1.0)
 	
 	var cur_audio := Rainbow.convert_color_to_audio(get_current_color())
-	var should_narrate : bool = (cur_audio != "" and not is_at_end()) and (PuzzleFramework.get_setting_value("narrate_colors") == true)
+	var should_narrate : bool = (cur_audio != "" and not is_at_end()) and (PuzzleSettings.get_value("narrate_colors") == true)
 	if should_narrate:
 		audio_narration.stream = load("res://map/color-list/sounds/" + cur_audio + ".ogg")
 		audio_narration.bus = "Game"

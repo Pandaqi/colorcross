@@ -10,10 +10,10 @@ var show_tutorial := false
 var active_tweens : Array[Tween] = []
 
 func _ready() -> void:
-	show_helpers = PuzzleFramework.get_setting_value("show_helpers") and PuzzleFramework.get_puzzle_difficulty().properties.allow_mixing
+	show_helpers = PuzzleSettings.get_value("show_helpers") and PuzzleSettings.get_difficulty().properties.allow_mixing
 	hide_helper()
 	
-	show_tutorial = PuzzleFramework.get_puzzle_difficulty_level() == PuzzleDifficulty.Difficulty.EASIEST and PuzzleFramework.get_setting_value("show_tutorial")
+	show_tutorial = PuzzleSettings.get_difficulty_level() == PuzzleDifficulty.Difficulty.EASIEST and PuzzleSettings.get_value("show_tutorial")
 	indicator.hide()
 
 func highlight_move(vis:PuzzleVisualizer) -> void:
@@ -34,20 +34,20 @@ func highlight_move(vis:PuzzleVisualizer) -> void:
 				matching_collectibles.append(collectible)
 	
 	# show current gem color
-	var tw1 := PuzzleTutorial.play_focus_grab_tween(cur_gem)
+	var tw1 := PuzzleTween.play_focus_grab_tween(cur_gem)
 	active_tweens.append(tw1)
 	await tw1.finished
 	
 	# show all matching collectibles (only wait for one to finish, not all in sequence)
 	var first_tween = null
 	for collectible in matching_collectibles:
-		var tw2 := PuzzleTutorial.play_focus_grab_tween(collectible)
+		var tw2 := PuzzleTween.play_focus_grab_tween(collectible)
 		active_tweens.append(tw2)
 		if not first_tween: first_tween = tw2
 	await first_tween.finished
 	
 	# show pointing hand at the right move
-	var tw3 := PuzzleTutorial.play_pointer_tween(indicator, cur_move.global_position)
+	var tw3 := PuzzleTween.play_pointer_tween(indicator, cur_move.global_position)
 	active_tweens.append(tw3)
 
 func disable() -> void:
